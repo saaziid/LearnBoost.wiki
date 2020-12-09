@@ -154,7 +154,9 @@ Requirements
 _3.1 Functional Requirements_
 
 1.	User can register as Teacher or a Student.
-                                                                                           Page 6
+                                                                                           
+
+                                                                                       Page 6
 
 2.	Teacher can create class.
 3.	Teacher can create class code.
