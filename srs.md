@@ -67,7 +67,9 @@ _ Keep data be secured: _
 _ Benefits of our project: _
 *Easy to use and accessible from all devices.
 * Effective communication and process.
-											Page 3
+											
+
+                                                                                             Page 3
 * Speed up the assignment process.
 * Effective feedback
 * Clean and user- friendly interface
@@ -152,7 +154,7 @@ Requirements
 _3.1 Functional Requirements_
 
 1.	User can register as Teacher or a Student.
-                                                              Page 6
+                                                                                           Page 6
 
 2.	Teacher can create class.
 3.	Teacher can create class code.
