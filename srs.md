@@ -9,32 +9,32 @@ member 4: Shourav Purkayastha 1512325042
  
 Chapter 1
 Introduction
-_ 1.1 PURPOSE: _				page 1
-_ 1.2 INTENDED AUDIENCE: _			page 1
-_ 1.3 INTENDED USE: _				page 1
-_ 1.4 Product Scope: _				page 1
+_ 1.1 PURPOSE: _				
+_ 1.2 INTENDED AUDIENCE: _			
+_ 1.3 INTENDED USE: _				
+_ 1.4 Product Scope: _				
 
 Chapter 2
 Overall Description
 
-_2.1User classes and characteristics_		page 4
+_2.1User classes and characteristics_		
 
-_2.2 User needs_				page 4
+_2.2 User needs_				
 
-_2.3 Operating Environment_			page 4
+_2.3 Operating Environment_			
 
-_2.4 Constrains_ 				page 5
+_2.4 Constrains_ 				
 
 Chapter 3
 Requirements
-_3.1 Functional Requirements_			page 5
-_3.2 Non Functional Requirements_               page 6
+_3.1 Functional Requirements_			
+_3.2 Non Functional Requirements_               
 
 
 
 
 
-											Page 1
+											
 Introduction:									
 The introduction of the Software Requirements Specification (SRS) provides an overview of the entire SRS with purpose, uses, references, and overview of the SRS. This document aims to gather and analyze and give an in-depth insight into the complete Classroom management system by defining the problem statement in detail. Nevertheless, it also connects students and teachers in a single platform and solves their needs with high-level product features. The detailed requirements of the are Classroom management system provided in this document. We are creating this project to help teachers and students to maintain their daily task. A teacher can easily create classes and generate random classroom codes for enrolling students. Students also access their class materials and also known their marks. Students and teachers are also post anything and commented on their posts quickly.
 _ 1.1 PURPOSE: _
@@ -46,7 +46,7 @@ Our project has a platform where many teachers attach materials like class sylla
 									
 
 
-											Page 2
+											
 _ 1.4 Product Scope: _								
 From the project purpose, the idea of " LearnBoost" comes in.
 _ Manage: _									
@@ -69,7 +69,7 @@ _ Benefits of our project: _
 * Effective communication and process.
 											
 
-                                                                                             Page 3
+                                                                                             
 * Speed up the assignment process.
 * Effective feedback
 * Clean and user- friendly interface
@@ -90,7 +90,7 @@ _ No automated quizzes or tests _:
 Both the online and physical teaching and learning experience has to work in collaboration
 											
 
-                                                                                        Page 4
+                                                                                        
 _ Impersonal _:
 Interaction between teachers and learners can happen only through google documents.
 
@@ -119,7 +119,7 @@ _2.3 Operating Environment_
 
 The system operates with the following software components and applications
 
-											Page 5
+											
 
 It is a web browser based web application. It will operate in all well-known browsers like Mozilla Firefox, Internet explorer, chrome, opera browser latex etc.
 The OS needed to access this web application is windows 8 and above, 32 or 64 bit and macOS. 
@@ -156,7 +156,7 @@ _3.1 Functional Requirements_
 1.	User can register as Teacher or a Student.
                                                                                            
 
-                                                                                       Page 6
+                                                                                       
 
 2.	Teacher can create class.
 3.	Teacher can create class code.
