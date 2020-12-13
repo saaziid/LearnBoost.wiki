@@ -1,0 +1,1 @@
+[Database schema](LearnBoost_Database_Schema.pdf)
