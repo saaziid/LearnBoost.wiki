@@ -1,1 +1,1 @@
-[Database schema](LearnBoost_Database_Schema.pdf)
+[Database schema](https://github.com/saaziid/LearnBoost/blob/main/LearnBoost_Database_Schema.pdf)
