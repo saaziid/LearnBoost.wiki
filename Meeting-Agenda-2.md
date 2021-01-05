@@ -11,8 +11,9 @@ December 09, 2020, at 09:00PM
 
 * Finalize coding standard
 * Finalize documentation tool
+* We complete the database schema and use-case diagram within the next week.
 
-### General Items
+## General Items
 * Allocate two members to create Use case diagram.
 * Each member should come up with their UI (User Interface) draft
 * Allocate two members to design homepage UI (User Interface) draft.
