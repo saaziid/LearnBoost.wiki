@@ -1,6 +1,6 @@
 # MEETING AGENDA 02
 
-December 09, 2020, at 09:00PM
+Date/Location: December 09, 2020, at 09:00PM, Google Meet.
 
 # Information Updates
 
