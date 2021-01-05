@@ -1,4 +1,4 @@
-*  Date/Location: 13-Nov-2020, Google Meet
+*  Date/Location: 09-Dec-2020, Google Meet
 
 *  Attendees: Shourav Purkayastha (SP), Tamanna Rahman (TR), Afrida Jahan (AJ), Sazidur Rahman (SR)
 * Start Time: 09.00 pm
