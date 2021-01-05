@@ -1,8 +1,8 @@
-USE CASE DETAILS:
+**USE CASE DETAILS:**
 
-TITLE: Register for classroom:
+**TITLE: Register for classroom:**
 Actor: Teacher
-Scenario:
+**Scenario:**
 
 1. Teacher has to register the account for classroom platform.
 2. Teacher and Students can then login the classroom.
@@ -11,61 +11,61 @@ Exception:
 1.Too many server requests are not controllable for the server.
 2. Too many users at a same time can cause server traffic.	
 3. User input error.
-Pre-conditions:
+**Pre-conditions:**
 
 1.	Teacher has a device with internet connectivity.
 2.	Teacher is familiar with web browsing.
 
-Post-conditions:
+**Post-conditions:**
 
 Successful: Teacher can register successfully.
 Unsuccessful: Due to server problem teacher can-not register the account.
 Exception: Stay in the same page if possible.
 
-TITLE: Creating Class:
+**TITLE: Creating Class:**
 Actor: Teacher:
 Scenario:
 
 1.Teacher can Create a classroom as a platform where she or he can provide important materials.
 
-Exception:
+**Exception:**
 
 
 1.Too many server requests are not controllable for the server.
 2. Too many users at a same time can cause server traffic.
 3. User input error.
 
-Precondition:
+**Precondition:**
 
 1.Teacher has a device with internet connectivity.
 2.Teacher is registered.
 3.Teacher is logged in.
 
-Post- condition:
+**Post- condition:**
 
 1.Successful: Teacher can create the class successfully.
 2.Unsuccessful: Due to server problem teacher can-not create class.
 3.Exception: Stay in the same page if possible.
 
-Title: Class-Code:
+**Title: Class-Code:**
 Actor: Teacher
-Scenario:
+**Scenario:**
 
 1. Once classroom is created by teacher, class-room code   will be created automatically.
 2. Class code uses to invite students to the class.
 3. All can always view the class code on the Stream page.
 
-Exception:
+**Exception:**
 1.Too many server requests are not controllable for the server.
 2. Too many users at a same time can cause server traffic.
 3. User input error.
 
-Pre-conditions:
+**Pre-conditions:**
 1.Teacher has a device with internet connectivity.
 2.Teacher is familiar with web browsing.
 3.Teacher is registered.
 4.Teacher is logged in.
-Post-condition:
+**Post-condition:**
 Successful: Has been Created the class code successfully.
 Unsuccessful: Due to server problem teacher can-not create the class code.
 Exception: Stay in the same page if possible.
