@@ -10,6 +10,6 @@ Globally installation of PHAR on a windows machine involves following diligently
 2.	Append ;C:bin on our PATH environment variable.
 3.	Download PHAR and save it inside the C:\bin folder we created as C:\bin\phpunit.phar
 4.	Open the windows terminal and create a wrapping batch script with the following commands:
-                        
+                        ![](https://www.w3resource.com/w3r_images/installation-of-php-unit-4.png)
 5.	Opening a new terminal, to confirm if our setup is complete by executing PHPUnit from any path as shown:
  
