@@ -12,6 +12,6 @@ Globally installation of PHAR on a windows machine involves following diligently
 4.	Open the windows terminal and create a wrapping batch script with the following commands:
                         ![](https://www.w3resource.com/w3r_images/installation-of-php-unit-4.png)
 5.	Opening a new terminal, to confirm if our setup is complete by executing PHPUnit from any path as shown:
-https://www.w3resource.com/w3r_images/installation-of-php-unit-5.png
+![](https://www.w3resource.com/w3r_images/installation-of-php-unit-5.png)
 
  
