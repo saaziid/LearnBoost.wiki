@@ -4,7 +4,7 @@
 
 **## Installation Process:**
 The PHP Archive (PHAR) is the easiest way to obtain PHPUnit
-**#Installation of PHAR in windows:**
+### **#Installation of PHAR in windows:**
 Globally installation of PHAR on a windows machine involves following diligently the following steps:
 1.	Create a directory for PHP binaries e.g: “C:\bin”
 2.	Append ;C:bin on our PATH environment variable.
