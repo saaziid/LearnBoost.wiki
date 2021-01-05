@@ -1,8 +1,8 @@
-**# Meeting Minutes 3**
+# **# Meeting Minutes 3**
 Date/Location: 05-01-2020, Google meet
 
-**Decisions**
+## **Decisions**
 	Unit testing tool “PhpUnit” is selected for the project.
-**Actions**
+### **Actions**
 	Complete coding for each functions
 	Each member choose two functions and complete the tasks in time.
